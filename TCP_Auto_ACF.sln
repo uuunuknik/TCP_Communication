@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34407.143
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TCP_Auto_ACF", "TCP_Auto_ACF\TCP_Auto_ACF.csproj", "{7A2CA5B1-20F8-4ED4-98F1-174037984839}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Setup_TCP_Auto_ACF", "Setup_TCP_Auto_ACF\Setup_TCP_Auto_ACF.vdproj", "{A43E1AC4-845C-4B90-BA46-F65F78BEFC47}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A2CA5B1-20F8-4ED4-98F1-174037984839}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A2CA5B1-20F8-4ED4-98F1-174037984839}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A2CA5B1-20F8-4ED4-98F1-174037984839}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A2CA5B1-20F8-4ED4-98F1-174037984839}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A43E1AC4-845C-4B90-BA46-F65F78BEFC47}.Debug|Any CPU.ActiveCfg = Debug
+		{A43E1AC4-845C-4B90-BA46-F65F78BEFC47}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2F4C2FE-68D9-4B19-A2E4-D18C1A641D36}
+	EndGlobalSection
+EndGlobal
